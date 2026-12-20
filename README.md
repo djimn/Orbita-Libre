@@ -3,6 +3,8 @@
 **A flat SVG icon theme for dark KDE Plasma desktops.**
 Version 4.5 · MarvinNation · CC BY 4.0
 
+[View on OpenDesktop](https://www.opendesktop.org/p/2384935/) · [View on KDE Store](https://store.kde.org/p/2384935/)
+
 ![Órbita Libre preview](previews/Cover.png)
 
 Órbita Libre uses transparent backgrounds and single-color silhouettes. Mint folders leave room for Dolphin thumbnails. File icons share a folded corner, with a different symbol for each family. The four main colors are mint `#72DAD0`, sky blue `#92C7FF`, lavender `#B6A4FF` and peach `#FFAD87`. Explicit folder color variants use additional shades.
